@@ -9,18 +9,6 @@
 | Original coursework | $652,211.63 | $587,917.51 | −$64,294.12 |
 | Public synthetic example | $130,871.31 | $119,584.42 | −$11,286.89 |
 
-## Run the model
-
-Tested with Python 3.13. The default run uses [synthetic inputs](demo.py) with a smaller graphite budget. The class workbook is excluded. The original case results were rechecked with that workbook locally.
-
-```sh
-python -m pip install -r requirements.txt
-python plan.py --schedule
-python -m unittest -v
-```
-
-With a copy of the original workbook, run `python plan.py --workbook Golf-Sport_information.xlsx --schedule`. Compile the complete memo from inside the memo directory with two passes of pdflatex on memo.tex, keeping output.txt beside it.
-
 ## What the solver decides
 
 The [Pyomo model](model.py) connects two plants, five components, four set designs and three months. It balances inventory at each location, limits labor, packing, graphite and assembly, and links Albuquerque sales to the opening decision. Quantities are continuous, so the plan can contain fractional sets. The store decision is binary.
@@ -39,3 +27,15 @@ A shadow price depends on a fixed store decision. [The scenario runner](plan.py)
 This check is local. Larger changes can shift the binding constraints or the preferred location decision. The tests also check feasibility, zero sales at the closed store and agreement between the mixed-integer optimum and the better conditional LP.
 
 The memo and its appendix preserve my original case analysis. The public runner uses HiGHS duals directly and does not require the course sensitivity helper.
+
+## Run the model
+
+Tested with Python 3.13. The default run uses [synthetic inputs](demo.py) with a smaller graphite budget. The class workbook is excluded. The original case results were rechecked with that workbook locally.
+
+```sh
+python -m pip install -r requirements.txt
+python plan.py --schedule
+python -m unittest -v
+```
+
+With a copy of the original workbook, run `python plan.py --workbook Golf-Sport_information.xlsx --schedule`. Compile the complete memo from inside the memo directory with two passes of pdflatex on memo.tex, keeping output.txt beside it.
