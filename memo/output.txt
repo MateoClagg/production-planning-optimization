@@ -1,0 +1,95 @@
+Maximal Net Worth: $652,211.63
+Open Albuquerque (Y): 0
+
+Components produced X[p,c,t]:
+               Steel shafts  Graphite shafts  Forged iron heads  Metal wood heads  Titanium insert heads
+(Chandler, 1)         500.0           1497.4             2169.2               0.0                    0.0
+(Chandler, 2)         500.0           1497.4             2169.2               0.0                    0.0
+(Chandler, 3)         500.0           1437.4             2169.2              30.0                    0.0
+(Tucson, 1)             0.0            502.6                0.0              60.4                 1630.8
+(Tucson, 2)             0.0            502.6                0.0              59.1                 1631.8
+(Tucson, 3)             0.0            562.6                0.0              15.0                 1629.7
+
+Components sold YC[p,c,t]:
+               Steel shafts  Graphite shafts  Forged iron heads  Metal wood heads  Titanium insert heads
+(Chandler, 1)           0.0            100.0              200.0              30.0                  100.0
+(Chandler, 2)           0.0            100.0              200.0              30.0                  100.0
+(Chandler, 3)           0.0            100.0              200.0              30.0                  100.0
+(Tucson, 1)             0.0            100.0              200.0              30.4                 1000.0
+(Tucson, 2)             0.0            100.0              200.0              29.1                 1000.0
+(Tucson, 3)             0.0            100.0              200.0              15.0                 1000.0
+
+Sets assembled A[p,s,t]:
+               Set: steel, metal  Set: steel, insert  Set: graphite, metal  Set: graphite, insert
+(Chandler, 1)                0.0                 0.0                   0.0                   84.6
+(Chandler, 2)                0.0                -0.0                  -0.0                   84.6
+(Chandler, 3)                0.0                38.5                   0.0                   46.2
+(Tucson, 1)                  0.0                38.5                   0.0                   53.8
+(Tucson, 2)                  0.0                38.5                   0.0                   53.8
+(Tucson, 3)                  0.0                -0.0                   0.0                   92.3
+
+Sets sold YS[l,s,t]:
+                  Set: steel, metal  Set: steel, insert  Set: graphite, metal  Set: graphite, insert
+(Chandler, 1)                  -0.0                 0.0                   0.0                    0.0
+(Chandler, 2)                  -0.0                 0.0                   0.0                    0.0
+(Chandler, 3)                  -0.0                 0.0                   0.0                    0.0
+(Tucson, 1)                    -0.0                38.5                   0.0                  138.5
+(Tucson, 2)                    -0.0                38.5                   0.0                  138.5
+(Tucson, 3)                    -0.0                38.5                   0.0                  138.5
+(Albuquerque, 1)               -0.0                -0.0                  -0.0                   -0.0
+(Albuquerque, 2)               -0.0                -0.0                  -0.0                   -0.0
+(Albuquerque, 3)               -0.0                -0.0                  -0.0                   -0.0
+
+Components shipped SC[o,d,c,t]:
+                       Steel shafts  Graphite shafts  Forged iron heads  Metal wood heads  Titanium insert heads
+(Chandler, Tucson, 1)         500.0            297.4             1123.1               0.0                    0.0
+(Chandler, Tucson, 2)         500.0            297.4             1123.1               0.0                    0.0
+(Chandler, Tucson, 3)           0.0            737.4             1123.1               0.0                    0.0
+(Tucson, Chandler, 1)           0.0              0.0                0.0              30.0                  353.8
+(Tucson, Chandler, 2)           0.0              0.0                0.0              30.0                  353.8
+(Tucson, Chandler, 3)           0.0              0.0                0.0               0.0                  353.8
+
+Sets shipped SS[o,d,s,t]:
+                            Set: steel, metal  Set: steel, insert  Set: graphite, metal  Set: graphite, insert
+(Chandler, Tucson, 1)                     0.0                -0.0                   0.0                   84.6
+(Chandler, Tucson, 2)                     0.0                -0.0                   0.0                   84.6
+(Chandler, Tucson, 3)                     0.0                38.5                  -0.0                   46.2
+(Chandler, Albuquerque, 1)               -0.0                -0.0                   0.0                    0.0
+(Chandler, Albuquerque, 2)               -0.0                -0.0                   0.0                    0.0
+(Chandler, Albuquerque, 3)               -0.0                -0.0                  -0.0                    0.0
+(Tucson, Chandler, 1)                     0.0                 0.0                   0.0                    0.0
+(Tucson, Chandler, 2)                     0.0                 0.0                  -0.0                    0.0
+(Tucson, Chandler, 3)                     0.0                 0.0                   0.0                    0.0
+(Tucson, Albuquerque, 1)                  0.0                 0.0                   0.0                    0.0
+(Tucson, Albuquerque, 2)                  0.0                 0.0                   0.0                    0.0
+(Tucson, Albuquerque, 3)                  0.0                 0.0                   0.0                    0.0
+
+Component inventory IC[p,c,t]:
+               Steel shafts  Graphite shafts  Forged iron heads  Metal wood heads  Titanium insert heads
+(Chandler, 1)           0.0              0.0                0.0               0.0                    0.0
+(Chandler, 2)           0.0              0.0                0.0               0.0                    0.0
+(Chandler, 3)           0.0              0.0                0.0               0.0                    0.0
+(Tucson, 1)             0.0              0.0                0.0               0.0                    0.0
+(Tucson, 2)             0.0              0.0                0.0               0.0                    1.0
+(Tucson, 3)             0.0              0.0                0.0               0.0                    0.0
+
+Set inventory IS[l,s,t]:
+                  Set: steel, metal  Set: steel, insert  Set: graphite, metal  Set: graphite, insert
+(Chandler, 1)                   0.0                 0.0                   0.0                    0.0
+(Chandler, 2)                   0.0                 0.0                   0.0                    0.0
+(Chandler, 3)                   0.0                 0.0                   0.0                    0.0
+(Tucson, 1)                     0.0                 0.0                  -0.0                    0.0
+(Tucson, 2)                     0.0                 0.0                   0.0                    0.0
+(Tucson, 3)                     0.0                 0.0                   0.0                    0.0
+(Albuquerque, 1)                0.0                 0.0                   0.0                    0.0
+(Albuquerque, 2)                0.0                 0.0                   0.0                   -0.0
+(Albuquerque, 3)                0.0                 0.0                   0.0                    0.0
+
+Finances:
+ Month  B[t]     MM[t]      C[t]
+     1   0.0  53730.98 244230.77
+     2   0.0 247801.44 241222.51
+     3   0.0 433849.53 234956.85
+
+Assets: $729,945.62
+Liabilities: $77,733.99
